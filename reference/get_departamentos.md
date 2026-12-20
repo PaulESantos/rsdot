@@ -61,20 +61,44 @@ Repository: <https://osf.io/qy4j6/overview>
 ## Examples
 
 ``` r
-if (FALSE) { # \dontrun{
+# \donttest{
 # Load all departments of Peru
 peru <- get_departamentos()
+#> Downloading file from OSF...
+#> URL: https://osf.io/download/grhe3/
+#> ✓ Download completed.
+#> Decompressing files...
+#> Reading spatial data...
+#> ✓ Data read successfully.
+#> ✓ Data loaded: 25 departments
 
 # Load a specific department (case-insensitive)
 cusco <- get_departamentos(departamento = "Cusco")
+#> ✓ Using cached file: v_departamentos_2023.zip
+#> Decompressing files...
+#> Reading spatial data...
+#> ✓ Data read successfully.
+#> ✓ Filtering completed: 1 department(s)
 
 # Load multiple departments (southern region)
 sur <- get_departamentos(
   departamento = c("PUNO", "TACNA", "MOQUEGUA", "AREQUIPA")
 )
+#> ✓ Using cached file: v_departamentos_2023.zip
+#> Decompressing files...
+#> Reading spatial data...
+#> ✓ Data read successfully.
+#> ✓ Filtering completed: 4 department(s)
 
 # Force data update
 peru_updated <- get_departamentos(force_update = TRUE)
+#> Downloading file from OSF...
+#> URL: https://osf.io/download/grhe3/
+#> ✓ Download completed.
+#> Decompressing files...
+#> Reading spatial data...
+#> ✓ Data read successfully.
+#> ✓ Data loaded: 25 departments
 
 # Silent execution
 lima <- get_departamentos(departamento = "LIMA", show_progress = FALSE)
@@ -90,5 +114,6 @@ ggplot(peru) +
     caption = "Source: INEI | Visor - SDOT"
   ) +
   theme_minimal()
-} # }
+
+# }
 ```

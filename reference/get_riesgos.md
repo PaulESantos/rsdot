@@ -71,11 +71,20 @@ Cache is stored under subdirectories of
 ## Examples
 
 ``` r
-if (FALSE) { # \dontrun{
+# \donttest{
 # List available types
 get_riesgos()
+#> Available risk types (tipo):
+#>   - evaluacion
+#>   - evaluacion_riesgos
+#>   - no_mitigable
+#>   - zonas_riesgos_no_mitigable
 
 # Load non-mitigable risk zones for Cusco
 r_cusco <- get_riesgos(tipo = "no_mitigable", departamento = "CUSCO")
-} # }
+#> Downloading: CUSCO...
+#> ✓ Download completed: CUSCO
+#> Loading data: CUSCO...
+#> ✓ Loaded: CUSCO (1 risk records)
+# }
 ```

@@ -60,8 +60,10 @@ DEMARCA OSF Repository: <https://osf.io/qy4j6/>
 ## Examples
 
 ``` r
-if (FALSE) { # \dontrun{
-# Load rural cadastre for a department
-catastro_cusco <- get_catastro_rural(departamento = "CUSCO")
-} # }
+# \donttest{
+# Requires local staging data until published to OSF
+try(catastro_cusco <- get_catastro_rural(departamento = "CUSCO"))
+#> Error : Los datos para 'servicios_ogc_catastro_rural.gpkg' se encuentran en preparación en sdot_data antes de su publicación oficial en OSF.
+#> Para cargarlos desde sdot_data local active: options(rsdot.use_staging = TRUE)
+# }
 ```

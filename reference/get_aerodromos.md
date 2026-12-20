@@ -112,17 +112,51 @@ DEMARCA OSF Repository: <https://osf.io/qy4j6/>
 ## Examples
 
 ``` r
-if (FALSE) { # \dontrun{
+# \donttest{
 # See available departments
 get_aerodromos()
+#> Available departments:
+#>   - AMAZONAS
+#>   - ANCASH
+#>   - APURIMAC
+#>   - AREQUIPA
+#>   - AYACUCHO
+#>   - CAJAMARCA
+#>   - CUSCO
+#>   - HUANUCO
+#>   - ICA
+#>   - JUNIN
+#>   - LA LIBERTAD
+#>   - LAMBAYEQUE
+#>   - LIMA
+#>   - LORETO
+#>   - MADRE DE DIOS
+#>   - MOQUEGUA
+#>   - PASCO
+#>   - PIURA
+#>   - PUNO
+#>   - SAN MARTIN
+#>   - TACNA
+#>   - TUMBES
+#>   - UCAYALI
+#> 
+#> Usage: get_aerodromos(departamento = 'CUSCO')
 
 # Load airfields of a full department
 aero_cusco <- get_aerodromos(departamento = "CUSCO")
+#> Downloading: CUSCO...
+#> ✓ Download completed: CUSCO
+#> Loading data: CUSCO...
+#> ✓ Loaded: CUSCO (26 airfields)
 
 # Filter by specific province
 aero_prov_cusco <- get_aerodromos(
   departamento = "CUSCO",
   provincia = "CUSCO"
 )
-} # }
+#> ✓ Using cache: CUSCO
+#> Loading data: CUSCO...
+#> ✓ Loaded: CUSCO (26 airfields)
+#> ✓ Filtered by province: 1 airfields
+# }
 ```

@@ -88,11 +88,27 @@ Cache is stored under subdirectories of
 ## Examples
 
 ``` r
-if (FALSE) { # \dontrun{
+# \donttest{
 # List available types
 get_peligros()
+#> Available hazard types (tipo):
+#>   - areas_exposicion_inundacion
+#>   - areas_exposicion_movimientos_masa
+#>   - exp_inundacion
+#>   - exp_mov_masa
+#>   - inventario_inundaciones
+#>   - puntos_criticos
+#>   - puntos_criticos_inundaciones
+#>   - tramos_criticos
+#>   - tramos_criticos_inundaciones
+#>   - zonas_criticas
+#>   - zonas_criticas_movimientos_masa
 
 # Load critical flood points for Cusco
 pc_cusco <- get_peligros(tipo = "puntos_criticos", departamento = "CUSCO")
-} # }
+#> Downloading: CUSCO...
+#> ✓ Download completed: CUSCO
+#> Loading data: CUSCO...
+#> ✓ Loaded: CUSCO (1164 hazard records)
+# }
 ```

@@ -78,11 +78,43 @@ Service Provider Institutions (RENIPRESS) 2024. DEMARCA OSF Repository:
 ## Examples
 
 ``` r
-if (FALSE) { # \dontrun{
+# \donttest{
 # See available departments
 get_ipress()
+#> Available departments:
+#>   - AMAZONAS
+#>   - ANCASH
+#>   - APURIMAC
+#>   - AREQUIPA
+#>   - AYACUCHO
+#>   - CAJAMARCA
+#>   - CALLAO
+#>   - CUSCO
+#>   - HUANCAVELICA
+#>   - HUANUCO
+#>   - ICA
+#>   - JUNIN
+#>   - LA LIBERTAD
+#>   - LAMBAYEQUE
+#>   - LIMA
+#>   - LORETO
+#>   - MADRE DE DIOS
+#>   - MOQUEGUA
+#>   - PASCO
+#>   - PIURA
+#>   - PUNO
+#>   - SAN MARTIN
+#>   - TACNA
+#>   - TUMBES
+#>   - UCAYALI
+#> 
+#> Usage: get_ipress(departamento = 'CUSCO')
 
 # Load IPRESS for Cusco
 ipress_cusco <- get_ipress(departamento = "CUSCO")
-} # }
+#> Downloading: CUSCO...
+#> ✓ Download completed: CUSCO
+#> Loading data: CUSCO...
+#> ✓ Loaded: CUSCO (851 health establishments)
+# }
 ```

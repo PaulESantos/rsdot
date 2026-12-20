@@ -70,11 +70,21 @@ Cache is stored under
 ## Examples
 
 ``` r
-if (FALSE) { # \dontrun{
+# \donttest{
 # Load national VAB model
 vab_nac <- get_vab_ccpp()
+#> Downloading file from OSF...
+#> URL: https://osf.io/download/6b03933c5a06a06940e0bf0e/
+#> ✓ Download completed.
+#> Reading spatial data...
+#> ✓ Data read successfully.
 
 # Load VAB model for Lima
 vab_lima <- get_vab_ccpp(cobertura = "lima")
-} # }
+#> Downloading file from OSF...
+#> URL: https://osf.io/download/6b039330c71bf75bd1d41996/
+#> ✓ Download completed.
+#> Reading spatial data...
+#> ✓ Data read successfully.
+# }
 ```

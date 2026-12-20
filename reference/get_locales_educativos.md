@@ -75,11 +75,43 @@ Repository: <https://osf.io/qy4j6/>
 ## Examples
 
 ``` r
-if (FALSE) { # \dontrun{
+# \donttest{
 # See available departments
 get_locales_educativos()
+#> Available departments:
+#>   - AMAZONAS
+#>   - ANCASH
+#>   - APURIMAC
+#>   - AREQUIPA
+#>   - AYACUCHO
+#>   - CAJAMARCA
+#>   - CALLAO
+#>   - CUSCO
+#>   - HUANCAVELICA
+#>   - HUANUCO
+#>   - ICA
+#>   - JUNIN
+#>   - LA LIBERTAD
+#>   - LAMBAYEQUE
+#>   - LIMA
+#>   - LORETO
+#>   - MADRE DE DIOS
+#>   - MOQUEGUA
+#>   - PASCO
+#>   - PIURA
+#>   - PUNO
+#>   - SAN MARTIN
+#>   - TACNA
+#>   - TUMBES
+#>   - UCAYALI
+#> 
+#> Usage: get_locales_educativos(departamento = 'CUSCO')
 
 # Load educational venues for Cusco
 locales_cusco <- get_locales_educativos(departamento = "CUSCO")
-} # }
+#> Downloading: CUSCO...
+#> ✓ Download completed: CUSCO
+#> Loading data: CUSCO...
+#> ✓ Loaded: CUSCO (5069 venues)
+# }
 ```

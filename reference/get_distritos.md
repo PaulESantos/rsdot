@@ -101,17 +101,41 @@ VISOR Repository: <https://osf.io/qy4j6/overview>
 ## Examples
 
 ``` r
-if (FALSE) { # \dontrun{
+# \donttest{
 # Load all districts of Peru (2023)
 distritos_peru <- get_distritos()
+#> Downloading file from OSF...
+#> URL: https://osf.io/download/j9ax8/
+#> ✓ Download completed.
+#> Decompressing files...
+#> Reading spatial data...
+#> ✓ Data read successfully.
+#> ✓ Data loaded: 1891 districts
 
 # Load 2025 districts update
 distritos_2025 <- get_distritos_2025()
+#> Downloading file from OSF...
+#> URL: https://osf.io/download/6b0371acd159471c5f26c448/
+#> ✓ Download completed.
+#> Reading spatial data...
+#> ✓ Data read successfully.
+#> ✓ Data loaded: 1890 districts
 
 # Load a specific district
 wanchaq <- get_distritos(distrito = "Wanchaq")
+#> ✓ Using cached file: v_distritos_2023.zip
+#> Decompressing files...
+#> Reading spatial data...
+#> ✓ Data read successfully.
+#> ✓ Filtering completed by district: 1 district(s)
 
 # Load all districts of a province
 distritos_cusco <- get_distritos(provincia = "Cusco")
-} # }
+#> ✓ Using cached file: v_distritos_2023.zip
+#> Decompressing files...
+#> Reading spatial data...
+#> ✓ Data read successfully.
+#> ✓ Filtering by province: 8 district(s) in Cusco
+#> ✓ Filtering completed by province: 8 district(s)
+# }
 ```

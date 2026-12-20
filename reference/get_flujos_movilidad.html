@@ -121,16 +121,29 @@ across multiple flow volume brackets (e.g. 100-1000, 1000-3500, etc.).</p>
 
     <div class="section level2">
     <h2 id="ref-examples">Examples<a class="anchor" aria-label="anchor" href="#ref-examples"></a></h2>
-    <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="kw">if</span> <span class="op">(</span><span class="cn">FALSE</span><span class="op">)</span> <span class="op">{</span> <span class="co"># \dontrun{</span></span></span>
+    <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="co"># \donttest{</span></span></span>
 <span class="r-in"><span><span class="co"># List available options</span></span></span>
 <span class="r-in"><span><span class="fu">get_flujos_movilidad</span><span class="op">(</span><span class="op">)</span></span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Available mobility flow types (tipo):</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - 'estudiantes' (Brackets: 100_1000, 1000_3500, 3500_7000, 7000_13000, 13000)</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - 'trabajadores' (Brackets: 100_1500, 1500_5000, 5000_10000, 10000_25000, 25000)</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># Load student flows between 100 and 1,000 trips</span></span></span>
 <span class="r-in"><span><span class="va">flujos_est</span> <span class="op">&lt;-</span> <span class="fu">get_flujos_estudiantes</span><span class="op">(</span>volumen <span class="op">=</span> <span class="st">"100_1000"</span><span class="op">)</span></span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Downloading file from OSF...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> URL: https://osf.io/download/6b0394545a06a06940e0bfe8/</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Download completed.</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Reading spatial data...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Data read successfully.</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># Load worker flows</span></span></span>
 <span class="r-in"><span><span class="va">flujos_trb</span> <span class="op">&lt;-</span> <span class="fu">get_flujos_trabajadores</span><span class="op">(</span>volumen <span class="op">=</span> <span class="st">"100_1500"</span><span class="op">)</span></span></span>
-<span class="r-in"><span><span class="op">}</span> <span class="co"># }</span></span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Downloading file from OSF...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> URL: https://osf.io/download/6b03947c07af5a7381d418a8/</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Download completed.</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Reading spatial data...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Data read successfully.</span>
+<span class="r-in"><span><span class="co"># }</span></span></span>
 <span class="r-in"><span></span></span>
 </code></pre></div>
     </div>

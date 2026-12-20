@@ -70,11 +70,43 @@ PROVIAS NACIONAL - MTC. Base Cartográfica de la Red Vial Departamental
 ## Examples
 
 ``` r
-if (FALSE) { # \dontrun{
+# \donttest{
 # See available departments
 get_red_vial_departamental()
+#> Available departments:
+#>   - AMAZONAS
+#>   - ANCASH
+#>   - APURIMAC
+#>   - AREQUIPA
+#>   - AYACUCHO
+#>   - CAJAMARCA
+#>   - CALLAO
+#>   - CUSCO
+#>   - HUANCAVELICA
+#>   - HUANUCO
+#>   - ICA
+#>   - JUNIN
+#>   - LA LIBERTAD
+#>   - LAMBAYEQUE
+#>   - LIMA
+#>   - LORETO
+#>   - MADRE DE DIOS
+#>   - MOQUEGUA
+#>   - PASCO
+#>   - PIURA
+#>   - PUNO
+#>   - SAN MARTIN
+#>   - TACNA
+#>   - TUMBES
+#>   - UCAYALI
+#> 
+#> Usage: get_red_vial_departamental(departamento = 'CUSCO')
 
 # Load road network for Cusco
 vias_cusco <- get_red_vial_departamental(departamento = "CUSCO")
-} # }
+#> Downloading: CUSCO...
+#> ✓ Download completed: CUSCO
+#> Loading data: CUSCO...
+#> ✓ Loaded: CUSCO (363 road sections)
+# }
 ```

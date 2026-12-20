@@ -131,16 +131,33 @@ by SDOT-PCM. Data includes polygon/grid geometry with standardized density indic
 
     <div class="section level2">
     <h2 id="ref-examples">Examples<a class="anchor" aria-label="anchor" href="#ref-examples"></a></h2>
-    <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="kw">if</span> <span class="op">(</span><span class="cn">FALSE</span><span class="op">)</span> <span class="op">{</span> <span class="co"># \dontrun{</span></span></span>
+    <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="co"># \donttest{</span></span></span>
 <span class="r-in"><span><span class="co"># List available types</span></span></span>
 <span class="r-in"><span><span class="fu">get_densidad_actividades</span><span class="op">(</span><span class="op">)</span></span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Available density models (tipo):</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - comercio</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - financiero</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - inmobiliario</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - mercado</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - mercados</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - viviendas</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># Load commerce density for Cusco</span></span></span>
 <span class="r-in"><span><span class="va">dens_com</span> <span class="op">&lt;-</span> <span class="fu">get_densidad_comercio</span><span class="op">(</span>departamento <span class="op">=</span> <span class="st">"CUSCO"</span><span class="op">)</span></span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Downloading file from OSF...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> URL: https://osf.io/download/6b0393495a06a06940e0bf17/</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Download completed.</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Reading spatial data...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Data read successfully.</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># Load financial services density</span></span></span>
 <span class="r-in"><span><span class="va">dens_fin</span> <span class="op">&lt;-</span> <span class="fu">get_densidad_financiero</span><span class="op">(</span>departamento <span class="op">=</span> <span class="st">"LIMA"</span><span class="op">)</span></span></span>
-<span class="r-in"><span><span class="op">}</span> <span class="co"># }</span></span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Downloading file from OSF...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> URL: https://osf.io/download/6b0393608db706a75fd418b9/</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Download completed.</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Reading spatial data...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Data read successfully.</span>
+<span class="r-in"><span><span class="co"># }</span></span></span>
 <span class="r-in"><span></span></span>
 </code></pre></div>
     </div>

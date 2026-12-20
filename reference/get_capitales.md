@@ -105,23 +105,72 @@ SDOT Viewer: <https://geosdot.servicios.gob.pe/visor/>
 ## Examples
 
 ``` r
-if (FALSE) { # \dontrun{
+# \donttest{
 # See available departments
 get_capitales()
+#> Departamentos disponibles:
+#>   - AMAZONAS
+#>   - ANCASH
+#>   - APURIMAC
+#>   - AREQUIPA
+#>   - AYACUCHO
+#>   - CAJAMARCA
+#>   - CALLAO
+#>   - CUSCO
+#>   - HUANCAVELICA
+#>   - HUANUCO
+#>   - ICA
+#>   - JUNIN
+#>   - LA LIBERTAD
+#>   - LAMBAYEQUE
+#>   - LIMA
+#>   - LORETO
+#>   - MADRE DE DIOS
+#>   - MOQUEGUA
+#>   - PASCO
+#>   - PIURA
+#>   - PUNO
+#>   - SAN MARTIN
+#>   - TACNA
+#>   - TUMBES
+#>   - UCAYALI
+#> 
+#> Uso: get_capitales(departamento = 'CUSCO')
 
 # Load capitals of a department
 capitales_cusco <- get_capitales(departamento = "CUSCO")
+#> Downloading: CUSCO...
+#> ✓ Download completed: CUSCO
+#> Loading data: CUSCO...
+#> ✓ Loaded: CUSCO (112 capitales)
 
 # Load multiple departments
 capitales_sur <- get_capitales(
   departamento = c("CUSCO", "PUNO", "AREQUIPA")
 )
+#> Downloading: AREQUIPA...
+#> ✓ Download completed: AREQUIPA
+#> Loading data: AREQUIPA...
+#> ✓ Loaded: AREQUIPA (109 capitales)
+#> ✓ Using cache: CUSCO
+#> Loading data: CUSCO...
+#> ✓ Loaded: CUSCO (112 capitales)
+#> Downloading: PUNO...
+#> ✓ Download completed: PUNO
+#> Loading data: PUNO...
+#> ✓ Loaded: PUNO (110 capitales)
+#> Combining data from multiple departments...
 
 # Filter by province
 capitales_lima_prov <- get_capitales(
   departamento = "LIMA",
   provincia = "LIMA"
 )
+#> Downloading: LIMA...
+#> ✓ Download completed: LIMA
+#> Loading data: LIMA...
+#> ✓ Loaded: LIMA (171 capitales)
+#> ✓ Filtered by province: 43 capitales
 
 # Filter by district
 capital_cusco_dist <- get_capitales(
@@ -129,10 +178,23 @@ capital_cusco_dist <- get_capitales(
   provincia = "CUSCO",
   distrito = "CUSCO"
 )
+#> ✓ Using cache: CUSCO
+#> Loading data: CUSCO...
+#> ✓ Loaded: CUSCO (112 capitales)
+#> ✓ Filtered by province: 8 capitales
+#> ✓ Filtered by district: 1 capitales
 
 # Visualization with ggplot2
 library(ggplot2)
 library(dplyr)
+#> 
+#> Attaching package: ‘dplyr’
+#> The following objects are masked from ‘package:stats’:
+#> 
+#>     filter, lag
+#> The following objects are masked from ‘package:base’:
+#> 
+#>     intersect, setdiff, setequal, union
 
 # Map of capitals by hierarchy
 ggplot(capitales_cusco) +
@@ -149,5 +211,6 @@ ggplot(capitales_cusco) +
     caption = "Source: INEI | Visor - SDOT"
   ) +
   theme_minimal()
-} # }
+
+# }
 ```

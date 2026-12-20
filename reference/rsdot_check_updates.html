@@ -81,13 +81,165 @@ currently present in the local cache.</p></dd>
 
     <div class="section level2">
     <h2 id="ref-examples">Examples<a class="anchor" aria-label="anchor" href="#ref-examples"></a></h2>
-    <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="kw">if</span> <span class="op">(</span><span class="cn">FALSE</span><span class="op">)</span> <span class="op">{</span> <span class="co"># \dontrun{</span></span></span>
+    <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="co"># \donttest{</span></span></span>
 <span class="r-in"><span><span class="co"># Check status of downloaded datasets in local cache</span></span></span>
 <span class="r-in"><span><span class="fu">rsdot_check_updates</span><span class="op">(</span><span class="op">)</span></span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> === Verificacion de Estado de Cache rsdot ===</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Directorio local: /home/runner/.cache/R/rsdot</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> === Catalogo de Capas Espaciales SDOT (35 capas disponibles) ===</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Se encontraron 13 capa(s) en la cache local:</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>                      capa                                     nombre</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1           departamentos          Limites Departamentales INEI 2023</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2              provincias             Limites Provinciales INEI 2023</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3               distritos              Limites Distritales INEI 2023</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4          distritos_2025      Limites Distritales Actualizados 2025</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5               capitales       Capitales por Jerarquia (Censo 2017)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6       red_vial_nacional            Red Vial Nacional (SINAC / MTC)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 7  red_vial_departamental                     Red Vial Departamental</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 8        red_vial_vecinal                   Red Vial Vecinal y Rural</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 9      locales_educativos                Locales Educativos (MINEDU)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 10   servicios_educativos   Servicios Educativos por Nivel/Modalidad</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 11      densidad_comercio Densidad de Comercio Mayorista y Minorista</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 12        cobertura_movil Cobertura Movil por Operador (2G/3G/4G/5G)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 13   riesgos_no_mitigable      Riesgos: Zonas de Riesgo No Mitigable</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>    archivos_cache tamano_mb  ultima_descarga                 estado</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1               6      9.00 2026-12-20 22:38 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2               6     20.19 2026-12-20 22:39 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3               7     75.94 2026-12-20 22:39 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4               1     27.82 2026-12-20 22:39 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5               4      0.46 2026-12-20 22:38 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6               1      4.29 2026-12-20 22:39 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 7               1     10.71 2026-12-20 22:39 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 8               1    122.94 2026-12-20 22:39 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 9               1      1.26 2026-12-20 22:39 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 10              1      1.74 2026-12-20 22:39 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 11              1      1.63 2026-12-20 22:38 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 12              1      0.54 2026-12-20 22:38 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 13              1      0.09 2026-12-20 22:39 EN CACHE (Actualizado)</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Tip: Si desea forzar la descarga de datos nuevos, use el argumento force_update = TRUE</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>      o limpie la cache completa con clear_rsdot_cache().</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># Check all layers in the catalog</span></span></span>
 <span class="r-in"><span><span class="fu">rsdot_check_updates</span><span class="op">(</span>show_all <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></span>
-<span class="r-in"><span><span class="op">}</span> <span class="co"># }</span></span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> === Verificacion de Estado de Cache rsdot ===</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Directorio local: /home/runner/.cache/R/rsdot</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> === Catalogo de Capas Espaciales SDOT (35 capas disponibles) ===</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Se encontraron 35 capa(s) en la cache local:</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>                                capa</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1                     departamentos</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2                        provincias</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3                         distritos</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4                    distritos_2025</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5                         capitales</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6                  centros_poblados</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 7                 red_vial_nacional</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 8            red_vial_departamental</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 9                  red_vial_vecinal</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 10                       aerodromos</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 11                           ipress</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 12               locales_educativos</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 13             servicios_educativos</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 14             densidad_poblacional</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 15     centros_poblados_crecimiento</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 16           tiempos_desplazamiento</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 17                densidad_comercio</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 18                densidad_mercados</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 19              densidad_financiero</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 20            densidad_inmobiliario</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 21               densidad_viviendas</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 22                         vab_ccpp</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 23                  cobertura_movil</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 24                cobertura_movil_c</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 25        peligros_areas_inundacion</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 26         peligros_puntos_criticos</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 27         peligros_tramos_criticos</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 28 peligros_inventario_inundaciones</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 29          peligros_areas_mov_masa</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 30          peligros_zonas_criticas</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 31               riesgos_evaluacion</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 32             riesgos_no_mitigable</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 33               flujos_estudiantes</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 34              flujos_trabajadores</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 35                   catastro_rural</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>                                                 nombre archivos_cache tamano_mb</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1                    Limites Departamentales INEI 2023              6      9.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2                       Limites Provinciales INEI 2023              6     20.19</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3                        Limites Distritales INEI 2023              7     75.94</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4                Limites Distritales Actualizados 2025              1     27.82</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5                 Capitales por Jerarquia (Censo 2017)              4      0.46</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6           Centros Poblados y Asentamientos Dispersos              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 7                      Red Vial Nacional (SINAC / MTC)              1      4.29</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 8                               Red Vial Departamental              1     10.71</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 9                             Red Vial Vecinal y Rural              1    122.94</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 10                   Aerodromos y Pistas de Aterrizaje              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 11          Establecimientos de Salud (IPRESS - MINSA)              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 12                         Locales Educativos (MINEDU)              1      1.26</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 13            Servicios Educativos por Nivel/Modalidad              1      1.74</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 14        Densidad Poblacional Intercensal (2007-2017)              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 15             Tasa de Crecimiento de Centros Poblados              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 16               Tiempos de Desplazamiento a Capitales              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 17          Densidad de Comercio Mayorista y Minorista              1      1.63</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 18                     Densidad de Mercados de Abastos              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 19       Densidad de Servicios Financieros y Bancarios              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 20                  Densidad de Actividad Inmobiliaria              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 21                               Densidad de Viviendas              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 22                 Valor Agregado Bruto de CCPP (150m)              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 23          Cobertura Movil por Operador (2G/3G/4G/5G)              1      0.54</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 24                Cobertura y Estaciones Base por CCPP              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 25          Peligros: Areas de Exposicion a Inundacion              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 26           Peligros: Puntos Criticos de Inundaciones              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 27           Peligros: Tramos Criticos de Inundaciones              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 28      Peligros: Inventario Historico de Inundaciones              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 29 Peligros: Areas de Exposicion a Movimientos en Masa              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 30    Peligros: Zonas Criticas por Movimientos en Masa              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 31         Riesgos: Evaluacion de Riesgos de Desastres              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 32               Riesgos: Zonas de Riesgo No Mitigable              1      0.09</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 33                  Flujos de Movilidad de Estudiantes              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 34                 Flujos de Movilidad de Trabajadores              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 35                              Catastro Rural MIDAGRI              0      0.00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>     ultima_descarga                 estado</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1  2026-12-20 22:38 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2  2026-12-20 22:39 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3  2026-12-20 22:39 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4  2026-12-20 22:39 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5  2026-12-20 22:38 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6                 -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 7  2026-12-20 22:39 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 8  2026-12-20 22:39 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 9  2026-12-20 22:39 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 10                -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 11                -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 12 2026-12-20 22:39 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 13 2026-12-20 22:39 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 14                -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 15                -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 16                -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 17 2026-12-20 22:38 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 18                -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 19                -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 20                -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 21                -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 22                -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 23 2026-12-20 22:38 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 24                -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 25                -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 26                -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 27                -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 28                -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 29                -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 30                -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 31                -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 32 2026-12-20 22:39 EN CACHE (Actualizado)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 33                -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 34                -          NO DESCARGADO</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 35                -          NO DESCARGADO</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Tip: Si desea forzar la descarga de datos nuevos, use el argumento force_update = TRUE</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>      o limpie la cache completa con clear_rsdot_cache().</span>
+<span class="r-in"><span><span class="co"># }</span></span></span>
 <span class="r-in"><span></span></span>
 </code></pre></div>
     </div>

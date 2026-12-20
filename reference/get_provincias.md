@@ -71,29 +71,65 @@ INEI (2023). Provincial Census Limits of Peru. DEMARCA Repository:
 ## Examples
 
 ``` r
-if (FALSE) { # \dontrun{
+# \donttest{
 # Load all provinces of Peru
 provincias_peru <- get_provincias()
+#> Downloading file from OSF...
+#> URL: https://osf.io/download/t36aj/
+#> ✓ Download completed.
+#> Decompressing files...
+#> Reading spatial data...
+#> ✓ Data read successfully.
+#> ✓ Data loaded: 196 province(s)
 
 # Load a specific province
 urubamba <- get_provincias(provincia = "Urubamba")
+#> ✓ Using cached file: v_provincias_2023.zip
+#> Decompressing files...
+#> Reading spatial data...
+#> ✓ Data read successfully.
+#> ✓ Data loaded: 1 province(s)
 
 # Load all provinces of a department
 provincias_cusco <- get_provincias(departamento = "Cusco")
+#> ✓ Using cached file: v_provincias_2023.zip
+#> Decompressing files...
+#> Reading spatial data...
+#> ✓ Data read successfully.
+#> ✓ Filtering by department: 13 province(s) in Cusco
+#> ✓ Data loaded: 13 province(s)
 
 # Load multiple specific provinces
 sur_chico <- get_provincias(
   provincia = c("CAÑETE", "CHINCHA", "PISCO")
 )
+#> ✓ Using cached file: v_provincias_2023.zip
+#> Decompressing files...
+#> Reading spatial data...
+#> ✓ Data read successfully.
+#> ✓ Data loaded: 3 province(s)
 
 # Combine filters: specific provinces of a department
 costa_lima <- get_provincias(
   provincia = c("CAÑETE", "YAUYOS"),
   departamento = "LIMA"
 )
+#> ✓ Using cached file: v_provincias_2023.zip
+#> Decompressing files...
+#> Reading spatial data...
+#> ✓ Data read successfully.
+#> ✓ Filtering by department: 10 province(s) in LIMA
+#> ✓ Data loaded: 2 province(s)
 
 # Force data update
 provincias_updated <- get_provincias(force_update = TRUE)
+#> Downloading file from OSF...
+#> URL: https://osf.io/download/t36aj/
+#> ✓ Download completed.
+#> Decompressing files...
+#> Reading spatial data...
+#> ✓ Data read successfully.
+#> ✓ Data loaded: 196 province(s)
 
 # Silent execution
 pasco <- get_provincias(departamento = "PASCO", show_progress = FALSE)
@@ -113,5 +149,6 @@ ggplot(provincias_cusco) +
   scale_fill_viridis_d(option = "plasma") +
   theme_minimal() +
   theme(legend.position = "right")
-} # }
+
+# }
 ```

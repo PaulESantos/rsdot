@@ -79,11 +79,43 @@ Estadística e Informática. Visor SDOT:
 ## Examples
 
 ``` r
-if (FALSE) { # \dontrun{
+# \donttest{
 # Ver departamentos disponibles
 get_centros_poblados()
+#> Departamentos disponibles:
+#>   - AMAZONAS
+#>   - ANCASH
+#>   - APURIMAC
+#>   - AREQUIPA
+#>   - AYACUCHO
+#>   - CAJAMARCA
+#>   - CALLAO
+#>   - CUSCO
+#>   - HUANCAVELICA
+#>   - HUANUCO
+#>   - ICA
+#>   - JUNIN
+#>   - LA LIBERTAD
+#>   - LAMBAYEQUE
+#>   - LIMA
+#>   - LORETO
+#>   - MADRE DE DIOS
+#>   - MOQUEGUA
+#>   - PASCO
+#>   - PIURA
+#>   - PUNO
+#>   - SAN MARTIN
+#>   - TACNA
+#>   - TUMBES
+#>   - UCAYALI
+#> 
+#> Uso: get_centros_poblados(departamento = 'CUSCO')
 
 # Cargar centros poblados de un departamento
 cp_tacna <- get_centros_poblados(departamento = "TACNA")
-} # }
+#> Downloading: TACNA...
+#> ✓ Download completed: TACNA
+#> Loading data: TACNA...
+#> ✓ Loaded: TACNA (944 centros poblados)
+# }
 ```

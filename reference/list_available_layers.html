@@ -84,13 +84,167 @@ such as GeoServer layer names and partition columns. Default is <code>FALSE</cod
 
     <div class="section level2">
     <h2 id="ref-examples">Examples<a class="anchor" aria-label="anchor" href="#ref-examples"></a></h2>
-    <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="kw">if</span> <span class="op">(</span><span class="cn">FALSE</span><span class="op">)</span> <span class="op">{</span> <span class="co"># \dontrun{</span></span></span>
-<span class="r-in"><span><span class="co"># List all supported layers</span></span></span>
+    <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="co"># List all supported layers</span></span></span>
 <span class="r-in"><span><span class="fu">list_available_layers</span><span class="op">(</span><span class="op">)</span></span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> === Catalogo de Capas Espaciales SDOT (35 capas disponibles) ===</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>                                Capa</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1                     departamentos</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2                        provincias</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3                         distritos</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4                    distritos_2025</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5                         capitales</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6                  centros_poblados</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 7                 red_vial_nacional</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 8            red_vial_departamental</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 9                  red_vial_vecinal</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 10                       aerodromos</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 11                           ipress</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 12               locales_educativos</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 13             servicios_educativos</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 14             densidad_poblacional</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 15     centros_poblados_crecimiento</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 16           tiempos_desplazamiento</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 17                densidad_comercio</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 18                densidad_mercados</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 19              densidad_financiero</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 20            densidad_inmobiliario</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 21               densidad_viviendas</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 22                         vab_ccpp</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 23                  cobertura_movil</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 24                cobertura_movil_c</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 25        peligros_areas_inundacion</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 26         peligros_puntos_criticos</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 27         peligros_tramos_criticos</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 28 peligros_inventario_inundaciones</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 29          peligros_areas_mov_masa</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 30          peligros_zonas_criticas</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 31               riesgos_evaluacion</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 32             riesgos_no_mitigable</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 33               flujos_estudiantes</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 34              flujos_trabajadores</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 35                   catastro_rural</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>                                            Descripcion</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1                    Limites Departamentales INEI 2023</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2                       Limites Provinciales INEI 2023</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3                        Limites Distritales INEI 2023</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4                Limites Distritales Actualizados 2025</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5                 Capitales por Jerarquia (Censo 2017)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6           Centros Poblados y Asentamientos Dispersos</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 7                      Red Vial Nacional (SINAC / MTC)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 8                               Red Vial Departamental</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 9                             Red Vial Vecinal y Rural</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 10                   Aerodromos y Pistas de Aterrizaje</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 11          Establecimientos de Salud (IPRESS - MINSA)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 12                         Locales Educativos (MINEDU)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 13            Servicios Educativos por Nivel/Modalidad</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 14        Densidad Poblacional Intercensal (2007-2017)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 15             Tasa de Crecimiento de Centros Poblados</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 16               Tiempos de Desplazamiento a Capitales</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 17          Densidad de Comercio Mayorista y Minorista</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 18                     Densidad de Mercados de Abastos</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 19       Densidad de Servicios Financieros y Bancarios</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 20                  Densidad de Actividad Inmobiliaria</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 21                               Densidad de Viviendas</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 22                 Valor Agregado Bruto de CCPP (150m)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 23          Cobertura Movil por Operador (2G/3G/4G/5G)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 24                Cobertura y Estaciones Base por CCPP</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 25          Peligros: Areas de Exposicion a Inundacion</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 26           Peligros: Puntos Criticos de Inundaciones</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 27           Peligros: Tramos Criticos de Inundaciones</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 28      Peligros: Inventario Historico de Inundaciones</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 29 Peligros: Areas de Exposicion a Movimientos en Masa</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 30    Peligros: Zonas Criticas por Movimientos en Masa</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 31         Riesgos: Evaluacion de Riesgos de Desastres</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 32               Riesgos: Zonas de Riesgo No Mitigable</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 33                  Flujos de Movilidad de Estudiantes</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 34                 Flujos de Movilidad de Trabajadores</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 35                              Catastro Rural MIDAGRI</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>                       Dominio                          Funcion_R</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1        Limites y Territorio                get_departamentos()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2        Limites y Territorio                   get_provincias()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3        Limites y Territorio                    get_distritos()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4        Limites y Territorio               get_distritos_2025()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5        Limites y Territorio                    get_capitales()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6        Limites y Territorio             get_centros_poblados()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 7       Transporte y Vialidad            get_red_vial_nacional()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 8       Transporte y Vialidad       get_red_vial_departamental()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 9       Transporte y Vialidad             get_red_vial_vecinal()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 10      Transporte y Vialidad                   get_aerodromos()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 11     Infraestructura Social                       get_ipress()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 12     Infraestructura Social           get_locales_educativos()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 13     Infraestructura Social         get_servicios_educativos()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 14 Demografia y Accesibilidad         get_densidad_poblacional()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 15 Demografia y Accesibilidad get_centros_poblados_crecimiento()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 16 Demografia y Accesibilidad       get_tiempos_desplazamiento()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 17 Demografia y Accesibilidad            get_densidad_comercio()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 18 Demografia y Accesibilidad            get_densidad_mercados()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 19 Demografia y Accesibilidad          get_densidad_financiero()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 20 Demografia y Accesibilidad        get_densidad_inmobiliario()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 21 Demografia y Accesibilidad           get_densidad_viviendas()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 22 Demografia y Accesibilidad                     get_vab_ccpp()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 23         Telecomunicaciones              get_cobertura_movil()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 24         Telecomunicaciones            get_cobertura_movil_c()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 25         Peligros y Riesgos             get_areas_inundacion()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 26         Peligros y Riesgos              get_puntos_criticos()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 27         Peligros y Riesgos              get_tramos_criticos()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 28         Peligros y Riesgos      get_inventario_inundaciones()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 29         Peligros y Riesgos       get_areas_movimientos_masa()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 30         Peligros y Riesgos               get_zonas_criticas()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 31         Peligros y Riesgos           get_evaluacion_riesgos()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 32         Peligros y Riesgos   get_zonas_riesgos_no_mitigable()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 33         Movilidad y Flujos           get_flujos_estudiantes()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 34         Movilidad y Flujos          get_flujos_trabajadores()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 35       Catastro y Propiedad               get_catastro_rural()</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>             Particion</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1            Nacional</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2     Nacional / Dep.</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3    Nacional / Prov.</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4    Nacional / Prov.</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5     Nacional / Dep.</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6  Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 7     Nacional / Dep.</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 8  Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 9  Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 10 Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 11 Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 12 Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 13 Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 14 Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 15 Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 16 Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 17    Nacional / Dep.</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 18    Nacional / Dep.</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 19    Nacional / Dep.</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 20    Nacional / Dep.</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 21    Nacional / Dep.</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 22    Nacional / Dep.</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 23 Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 24 Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 25 Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 26 Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 27 Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 28 Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 29 Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 30 Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 31 Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 32 Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 33  Nacional / Rangos</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 34  Nacional / Rangos</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 35    Nacional / Dep.</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># Filter only transportation layers</span></span></span>
 <span class="r-in"><span><span class="fu">list_available_layers</span><span class="op">(</span>domain <span class="op">=</span> <span class="st">"transport"</span><span class="op">)</span></span></span>
-<span class="r-in"><span><span class="op">}</span> <span class="co"># }</span></span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> === Catalogo de Capas Espaciales SDOT (4 capas disponibles) ===</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>                      Capa                       Descripcion</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 7       red_vial_nacional   Red Vial Nacional (SINAC / MTC)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 8  red_vial_departamental            Red Vial Departamental</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 9        red_vial_vecinal          Red Vial Vecinal y Rural</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 10             aerodromos Aerodromos y Pistas de Aterrizaje</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>                  Dominio                    Funcion_R          Particion</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 7  Transporte y Vialidad      get_red_vial_nacional()    Nacional / Dep.</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 8  Transporte y Vialidad get_red_vial_departamental() Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 9  Transporte y Vialidad       get_red_vial_vecinal() Departamental (25)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 10 Transporte y Vialidad             get_aerodromos() Departamental (25)</span>
 <span class="r-in"><span></span></span>
 </code></pre></div>
     </div>

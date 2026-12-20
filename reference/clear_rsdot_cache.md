@@ -15,7 +15,8 @@ Invisible TRUE if deleted successfully.
 ## Examples
 
 ``` r
-if (FALSE) { # \dontrun{
+# \donttest{
 clear_rsdot_cache()
-} # }
+#> rsdot cache deleted: /home/runner/.cache/R/rsdot
+# }
 ```

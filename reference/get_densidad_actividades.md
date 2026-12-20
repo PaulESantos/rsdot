@@ -89,14 +89,31 @@ Cache is stored under
 ## Examples
 
 ``` r
-if (FALSE) { # \dontrun{
+# \donttest{
 # List available types
 get_densidad_actividades()
+#> Available density models (tipo):
+#>   - comercio
+#>   - financiero
+#>   - inmobiliario
+#>   - mercado
+#>   - mercados
+#>   - viviendas
 
 # Load commerce density for Cusco
 dens_com <- get_densidad_comercio(departamento = "CUSCO")
+#> Downloading file from OSF...
+#> URL: https://osf.io/download/6b0393495a06a06940e0bf17/
+#> ✓ Download completed.
+#> Reading spatial data...
+#> ✓ Data read successfully.
 
 # Load financial services density
 dens_fin <- get_densidad_financiero(departamento = "LIMA")
-} # }
+#> Downloading file from OSF...
+#> URL: https://osf.io/download/6b0393608db706a75fd418b9/
+#> ✓ Download completed.
+#> Reading spatial data...
+#> ✓ Data read successfully.
+# }
 ```

@@ -126,13 +126,45 @@ DEMARCA OSF Repository: <a href="https://osf.io/qy4j6/" class="external-link">ht
 
     <div class="section level2">
     <h2 id="ref-examples">Examples<a class="anchor" aria-label="anchor" href="#ref-examples"></a></h2>
-    <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="kw">if</span> <span class="op">(</span><span class="cn">FALSE</span><span class="op">)</span> <span class="op">{</span> <span class="co"># \dontrun{</span></span></span>
+    <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="co"># \donttest{</span></span></span>
 <span class="r-in"><span><span class="co"># See available departments</span></span></span>
 <span class="r-in"><span><span class="fu">get_red_vial_departamental</span><span class="op">(</span><span class="op">)</span></span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Available departments:</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - AMAZONAS</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - ANCASH</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - APURIMAC</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - AREQUIPA</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - AYACUCHO</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - CAJAMARCA</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - CALLAO</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - CUSCO</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - HUANCAVELICA</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - HUANUCO</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - ICA</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - JUNIN</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - LA LIBERTAD</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - LAMBAYEQUE</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - LIMA</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - LORETO</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - MADRE DE DIOS</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - MOQUEGUA</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - PASCO</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - PIURA</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - PUNO</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - SAN MARTIN</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - TACNA</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - TUMBES</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   - UCAYALI</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Usage: get_red_vial_departamental(departamento = 'CUSCO')</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># Load road network for Cusco</span></span></span>
 <span class="r-in"><span><span class="va">vias_cusco</span> <span class="op">&lt;-</span> <span class="fu">get_red_vial_departamental</span><span class="op">(</span>departamento <span class="op">=</span> <span class="st">"CUSCO"</span><span class="op">)</span></span></span>
-<span class="r-in"><span><span class="op">}</span> <span class="co"># }</span></span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Downloading: CUSCO...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Download completed: CUSCO</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Loading data: CUSCO...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Loaded: CUSCO (363 road sections)</span>
+<span class="r-in"><span><span class="co"># }</span></span></span>
 <span class="r-in"><span></span></span>
 </code></pre></div>
     </div>

@@ -143,19 +143,43 @@ SDOT DEMARCA PERU VISOR Repository: <a href="https://osf.io/qy4j6/overview" clas
 
     <div class="section level2">
     <h2 id="ref-examples">Examples<a class="anchor" aria-label="anchor" href="#ref-examples"></a></h2>
-    <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="kw">if</span> <span class="op">(</span><span class="cn">FALSE</span><span class="op">)</span> <span class="op">{</span> <span class="co"># \dontrun{</span></span></span>
+    <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="co"># \donttest{</span></span></span>
 <span class="r-in"><span><span class="co"># Load all districts of Peru (2023)</span></span></span>
 <span class="r-in"><span><span class="va">distritos_peru</span> <span class="op">&lt;-</span> <span class="fu">get_distritos</span><span class="op">(</span><span class="op">)</span></span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Downloading file from OSF...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> URL: https://osf.io/download/j9ax8/</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Download completed.</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Decompressing files...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Reading spatial data...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Data read successfully.</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Data loaded: 1891 districts</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># Load 2025 districts update</span></span></span>
 <span class="r-in"><span><span class="va">distritos_2025</span> <span class="op">&lt;-</span> <span class="fu">get_distritos_2025</span><span class="op">(</span><span class="op">)</span></span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Downloading file from OSF...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> URL: https://osf.io/download/6b0371acd159471c5f26c448/</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Download completed.</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Reading spatial data...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Data read successfully.</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Data loaded: 1890 districts</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># Load a specific district</span></span></span>
 <span class="r-in"><span><span class="va">wanchaq</span> <span class="op">&lt;-</span> <span class="fu">get_distritos</span><span class="op">(</span>distrito <span class="op">=</span> <span class="st">"Wanchaq"</span><span class="op">)</span></span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Using cached file: v_distritos_2023.zip</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Decompressing files...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Reading spatial data...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Data read successfully.</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Filtering completed by district: 1 district(s)</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># Load all districts of a province</span></span></span>
 <span class="r-in"><span><span class="va">distritos_cusco</span> <span class="op">&lt;-</span> <span class="fu">get_distritos</span><span class="op">(</span>provincia <span class="op">=</span> <span class="st">"Cusco"</span><span class="op">)</span></span></span>
-<span class="r-in"><span><span class="op">}</span> <span class="co"># }</span></span></span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Using cached file: v_distritos_2023.zip</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Decompressing files...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Reading spatial data...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Data read successfully.</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Filtering by province: 8 district(s) in Cusco</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> ✓ Filtering completed by province: 8 district(s)</span>
+<span class="r-in"><span><span class="co"># }</span></span></span>
 <span class="r-in"><span></span></span>
 </code></pre></div>
     </div>
