@@ -21,7 +21,7 @@ file modification dates to assist users in knowing if local data is current
 or if newer versions are available.
 }
 \examples{
-\dontrun{
+\donttest{
 # Check status of downloaded datasets in local cache
 rsdot_check_updates()
 

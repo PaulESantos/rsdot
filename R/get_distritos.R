@@ -44,7 +44,7 @@
 #' Data source: DEMARCA Repository on OSF (\url{https://osf.io/j9ax8/})
 #'
 #' @examples
-#' \dontrun{
+#' \donttest{
 #' # Load all districts of Peru (2023)
 #' distritos_peru <- get_distritos()
 #'

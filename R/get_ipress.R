@@ -30,7 +30,7 @@
 #' in cache: \code{tools::R_user_dir("rsdot", which = "cache")/ipress/}.
 #'
 #' @examples
-#' \dontrun{
+#' \donttest{
 #' # See available departments
 #' get_ipress()
 #'

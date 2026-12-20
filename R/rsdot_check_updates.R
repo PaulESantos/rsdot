@@ -12,7 +12,7 @@
 #' @return A \code{data.frame} with the update and cache status of each layer (returned invisibly).
 #'
 #' @examples
-#' \dontrun{
+#' \donttest{
 #' # Check status of downloaded datasets in local cache
 #' rsdot_check_updates()
 #'

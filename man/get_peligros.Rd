@@ -69,7 +69,7 @@ of exposure, critical points, and tramos.
 Cache is stored under subdirectories of \code{tools::R_user_dir("rsdot", which = "cache")/}.
 }
 \examples{
-\dontrun{
+\donttest{
 # List available types
 get_peligros()
 

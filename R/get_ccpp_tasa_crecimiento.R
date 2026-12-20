@@ -29,7 +29,7 @@
 #' in cache: \code{tools::R_user_dir("rsdot", which = "cache")/densidad_crecimiento_pob_ccpp/}.
 #'
 #' @examples
-#' \dontrun{
+#' \donttest{
 #' # See available departments
 #' get_centros_poblados_crecimiento()
 #'

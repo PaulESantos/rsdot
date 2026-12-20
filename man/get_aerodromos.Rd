@@ -70,7 +70,7 @@ Cache is stored in: \code{tools::R_user_dir("rsdot", which = "cache")/aerodromos
 \strong{NOTE:} Geometries are POINT type and represent the location of each airfield.
 }
 \examples{
-\dontrun{
+\donttest{
 # See available departments
 get_aerodromos()
 

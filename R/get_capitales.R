@@ -49,7 +49,7 @@
 #' correspond to the census year.
 #'
 #' @examples
-#' \dontrun{
+#' \donttest{
 #' # See available departments
 #' get_capitales()
 #'

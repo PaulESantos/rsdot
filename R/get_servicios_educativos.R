@@ -26,7 +26,7 @@
 #' in cache: \code{tools::R_user_dir("rsdot", which = "cache")/servicios_educativos/}.
 #'
 #' @examples
-#' \dontrun{
+#' \donttest{
 #' # See available departments
 #' get_servicios_educativos()
 #'

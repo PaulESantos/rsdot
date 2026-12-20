@@ -44,7 +44,7 @@ by SDOT-PCM. Available at national coverage or focused metropolitan domains (Lim
 Cache is stored under \code{tools::R_user_dir("rsdot", which = "cache")/vab_ccpp/}.
 }
 \examples{
-\dontrun{
+\donttest{
 # Load national VAB model
 vab_nac <- get_vab_ccpp()
 

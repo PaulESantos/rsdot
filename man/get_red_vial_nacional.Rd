@@ -39,7 +39,7 @@ The function downloads data from OSF (Open Science Framework) and stores it
 in cache: \code{tools::R_user_dir("rsdot", which = "cache")/red_vial_nacional/}.
 }
 \examples{
-\dontrun{
+\donttest{
 # See available departments
 get_red_vial_nacional()
 

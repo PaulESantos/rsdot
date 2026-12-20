@@ -6,6 +6,7 @@ test_that("get_distritos supports ano 2025 and get_distritos_2025 alias", {
   old_opt <- getOption("rsdot.use_staging")
   on.exit(options(rsdot.use_staging = old_opt), add = TRUE)
   options(rsdot.use_staging = TRUE)
+  skip_if_not(dir.exists("sdot_data") || dir.exists("../../sdot_data"), "Local staging data not available")
 
   d2025 <- get_distritos_2025(departamento = "CUSCO", show_progress = FALSE)
   expect_s3_class(d2025, "sf")
@@ -30,6 +31,7 @@ test_that("get_densidad_actividades validates input and catalog", {
   old_opt <- getOption("rsdot.use_staging")
   on.exit(options(rsdot.use_staging = old_opt), add = TRUE)
   options(rsdot.use_staging = TRUE)
+  skip_if_not(dir.exists("sdot_data") || dir.exists("../../sdot_data"), "Local staging data not available")
 
   d_com <- get_densidad_comercio(show_progress = FALSE)
   expect_s3_class(d_com, "sf")
@@ -50,6 +52,7 @@ test_that("get_vab_ccpp validates input and catalog", {
   old_opt <- getOption("rsdot.use_staging")
   on.exit(options(rsdot.use_staging = old_opt), add = TRUE)
   options(rsdot.use_staging = TRUE)
+  skip_if_not(dir.exists("sdot_data") || dir.exists("../../sdot_data"), "Local staging data not available")
 
   vab_callao <- get_vab_ccpp(cobertura = "callao", show_progress = FALSE)
   expect_s3_class(vab_callao, "sf")
@@ -84,6 +87,7 @@ test_that("get_flujos_movilidad validates input and catalog", {
   old_opt <- getOption("rsdot.use_staging")
   on.exit(options(rsdot.use_staging = old_opt), add = TRUE)
   options(rsdot.use_staging = TRUE)
+  skip_if_not(dir.exists("sdot_data") || dir.exists("../../sdot_data"), "Local staging data not available")
 
   fl_est <- get_flujos_estudiantes(volumen = "100_1000", show_progress = FALSE)
   expect_s3_class(fl_est, "sf")

@@ -13,7 +13,7 @@ Invisible TRUE if deleted successfully.
 Deletes all downloaded files in the rsdot cache directory.
 }
 \examples{
-\dontrun{
+\donttest{
 clear_rsdot_cache()
 }
 }

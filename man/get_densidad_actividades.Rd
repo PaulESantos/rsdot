@@ -64,7 +64,7 @@ by SDOT-PCM. Data includes polygon/grid geometry with standardized density indic
 Cache is stored under \code{tools::R_user_dir("rsdot", which = "cache")/densidad_actividades/}.
 }
 \examples{
-\dontrun{
+\donttest{
 # List available types
 get_densidad_actividades()
 

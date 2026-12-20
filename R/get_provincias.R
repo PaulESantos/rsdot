@@ -30,7 +30,7 @@
 #' Data source: DEMARCA Repository on OSF (\url{https://osf.io/t36aj/})
 #'
 #' @examples
-#' \dontrun{
+#' \donttest{
 #' # Load all provinces of Peru
 #' provincias_peru <- get_provincias()
 #'

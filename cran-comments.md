@@ -1,3 +1,9 @@
+## Resubmission
+This is a resubmission addressing the feedback from CRAN reviewer Leonore Hochhauser:
+* Removed single quotes around acronyms (SDOT, PCM, INEI, R) in Title and Description in DESCRIPTION.
+* Added reference URLs in angle brackets (`<https://geosdot.servicios.gob.pe/visor/>`, `<https://osf.io/qy4j6/>`) to Description.
+* Replaced `\dontrun{}` with `\donttest{}` across remote data-downloading examples, and unwrapped fast local examples (`list_available_layers()`).
+
 ## Test environments
 * local Windows 11 x64 (build 26300), R 4.6.1 (2026-06-24 ucrt)
 * local Windows 11 x64, R 4.6.2 (2026-10-29 ucrt)
@@ -7,18 +13,8 @@
 
 0 errors | 0 warnings | 1 note
 
-* Initial submission to CRAN.
-
-### Notes
-
-* checking CRAN incoming feasibility ... NOTE
+* This is a new submission.
   Maintainer: 'Paul Efren Santos Andrade <paulefrens@gmail.com>'
-  New submission
-  (Expected note for first submission to CRAN).
-
-* Expanded coverage to 35 spatial layers across 8 thematic domains.
-* Fully updated OSF repository connection with direct GeoPackage binary downloads.
-* All functions, examples, and shortcuts documented with clean CRAN compliance.
 
 ## Downstream dependencies
 There are currently no downstream dependencies on CRAN for this package.

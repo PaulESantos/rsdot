@@ -51,7 +51,7 @@
 #' **NOTE:** Geometries are POINT type and represent the location of each airfield.
 #'
 #' @examples
-#' \dontrun{
+#' \donttest{
 #' # See available departments
 #' get_aerodromos()
 #'

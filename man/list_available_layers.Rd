@@ -24,12 +24,10 @@ package, detailing the layer key, thematic domain, source layer in GeoServer,
 geographic partitioning level, and the recommended R access function.
 }
 \examples{
-\dontrun{
 # List all supported layers
 list_available_layers()
 
 # Filter only transportation layers
 list_available_layers(domain = "transport")
-}
 
 }

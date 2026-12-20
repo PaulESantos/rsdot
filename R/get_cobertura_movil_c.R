@@ -28,7 +28,7 @@
 #' Los datos están en formato GeoPackage (.gpkg).
 #'
 #' @examples
-#' \dontrun{
+#' \donttest{
 #' # Ver departamentos disponibles
 #' get_cobertura_movil()
 #'

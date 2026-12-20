@@ -68,7 +68,7 @@ location of the capitals according to the 2017 Census. Population data
 correspond to the census year.
 }
 \examples{
-\dontrun{
+\donttest{
 # See available departments
 get_capitales()
 

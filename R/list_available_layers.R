@@ -14,13 +14,11 @@
 #' @return A \code{data.frame} containing the catalog of layers.
 #'
 #' @examples
-#' \dontrun{
 #' # List all supported layers
 #' list_available_layers()
 #'
 #' # Filter only transportation layers
 #' list_available_layers(domain = "transport")
-#' }
 #'
 #' @export
 list_available_layers <- function(domain = NULL, show_details = FALSE) {

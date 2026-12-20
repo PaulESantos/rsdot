@@ -61,7 +61,7 @@ The function downloads data from OSF (Open Science Framework) and stores it
 in persistent cache: \code{tools::R_user_dir("rsdot", which = "cache")/tiempo_desplazamiento/}.
 }
 \examples{
-\dontrun{
+\donttest{
 # See available departments
 get_tiempos_desplazamiento()
 

@@ -23,6 +23,7 @@ test_that("get_peligros validates input and catalog", {
   old_opt <- getOption("rsdot.use_staging")
   on.exit(options(rsdot.use_staging = old_opt), add = TRUE)
   options(rsdot.use_staging = TRUE)
+  skip_if_not(dir.exists("sdot_data") || dir.exists("../../sdot_data"), "Local staging data not available")
 
   pel_cusco <- get_peligros(tipo = "puntos_criticos", departamento = "CUSCO", show_progress = FALSE)
   expect_s3_class(pel_cusco, "sf")
@@ -57,6 +58,7 @@ test_that("get_riesgos validates input and catalog", {
   old_opt <- getOption("rsdot.use_staging")
   on.exit(options(rsdot.use_staging = old_opt), add = TRUE)
   options(rsdot.use_staging = TRUE)
+  skip_if_not(dir.exists("sdot_data") || dir.exists("../../sdot_data"), "Local staging data not available")
 
   rie_cusco <- get_riesgos(tipo = "evaluacion_riesgos", departamento = "CUSCO", show_progress = FALSE)
   expect_s3_class(rie_cusco, "sf")
@@ -86,6 +88,7 @@ test_that("get_tiempos_desplazamiento validates input and catalog", {
   old_opt <- getOption("rsdot.use_staging")
   on.exit(options(rsdot.use_staging = old_opt), add = TRUE)
   options(rsdot.use_staging = TRUE)
+  skip_if_not(dir.exists("sdot_data") || dir.exists("../../sdot_data"), "Local staging data not available")
 
   td_callao <- get_tiempos_desplazamiento(departamento = "CALLAO", show_progress = FALSE)
   expect_s3_class(td_callao, "sf")

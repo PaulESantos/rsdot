@@ -39,7 +39,7 @@ The data corresponds to the official INEI 2023 census limits.
 Data source: DEMARCA Repository on OSF (\url{https://osf.io/grhe3/})
 }
 \examples{
-\dontrun{
+\donttest{
 # Load all departments of Peru
 peru <- get_departamentos()
 

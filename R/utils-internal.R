@@ -74,7 +74,7 @@ find_staging_file <- function(file_name) {
 #'
 #' @return Invisible TRUE if deleted successfully.
 #' @examples
-#' \dontrun{
+#' \donttest{
 #' clear_rsdot_cache()
 #' }
 #' @export
@@ -95,32 +95,41 @@ clear_rsdot_cache <- function() {
 # @param timeout Integer. Maximum time in seconds (default 300 = 5 min).
 # @return Invisible TRUE if successful, FALSE if failed.
 # @importFrom utils download.file
-download_file_safe <- function(url, destfile, show_progress = TRUE, timeout = 300) {
+download_file_safe <- function(url, destfile, show_progress = TRUE, timeout = 300, max_retries = 3) {
     timeout_original <- getOption("timeout")
     on.exit(options(timeout = timeout_original))
     options(timeout = timeout)
 
-    tryCatch(
-        {
-            utils::download.file(
-                url = url,
-                destfile = destfile,
-                mode = "wb",
-                quiet = !show_progress
-            )
-            TRUE
-        },
-        error = function(e) {
-            warning(
-                "Error downloading from: ", url, "\n",
-                "Details: ", e$message, "\n",
-                "The resource may be temporarily unavailable.",
-                call. = FALSE,
-                immediate. = TRUE
-            )
-            FALSE
-        }
+    last_error <- NULL
+    for (attempt in seq_len(max_retries)) {
+        res <- tryCatch(
+            {
+                utils::download.file(
+                    url = url,
+                    destfile = destfile,
+                    mode = "wb",
+                    quiet = !show_progress
+                )
+                TRUE
+            },
+            error = function(e) {
+                last_error <<- e$message
+                if (file.exists(destfile)) unlink(destfile)
+                FALSE
+            }
+        )
+        if (isTRUE(res)) return(TRUE)
+        if (attempt < max_retries) Sys.sleep(2)
+    }
+
+    warning(
+        "Error downloading from: ", url, "\n",
+        "Details: ", last_error, "\n",
+        "The resource may be temporarily unavailable.",
+        call. = FALSE,
+        immediate. = TRUE
     )
+    FALSE
 }
 
 # Secure reading of SF files with optional encoding correction

@@ -28,7 +28,7 @@
 #' Cache is stored under \code{tools::R_user_dir("rsdot", which = "cache")/flujos_movilidad/}.
 #'
 #' @examples
-#' \dontrun{
+#' \donttest{
 #' # List available options
 #' get_flujos_movilidad()
 #'

@@ -55,7 +55,7 @@ across multiple flow volume brackets (e.g. 100-1000, 1000-3500, etc.).
 Cache is stored under \code{tools::R_user_dir("rsdot", which = "cache")/flujos_movilidad/}.
 }
 \examples{
-\dontrun{
+\donttest{
 # List available options
 get_flujos_movilidad()
 

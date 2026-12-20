@@ -47,7 +47,7 @@ The function downloads data from OSF (Open Science Framework) and stores it
 in cache: \code{tools::R_user_dir("rsdot", which = "cache")/locales_educativos/}.
 }
 \examples{
-\dontrun{
+\donttest{
 # See available departments
 get_locales_educativos()
 

@@ -49,7 +49,7 @@ en caché durante la sesión de R. Los datos están en formato GeoPackage (.gpkg
 Cache is stored in: \code{tools::R_user_dir("rsdot", which = "cache")/centros_poblados/}
 }
 \examples{
-\dontrun{
+\donttest{
 # Ver departamentos disponibles
 get_centros_poblados()
 

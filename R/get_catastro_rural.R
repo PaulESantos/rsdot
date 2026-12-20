@@ -16,9 +16,9 @@
 #' Cache is stored under \code{tools::R_user_dir("rsdot", which = "cache")/catastro_rural/}.
 #'
 #' @examples
-#' \dontrun{
-#' # Load rural cadastre for a department
-#' catastro_cusco <- get_catastro_rural(departamento = "CUSCO")
+#' \donttest{
+#' # Requires local staging data until published to OSF
+#' try(catastro_cusco <- get_catastro_rural(departamento = "CUSCO"))
 #' }
 #'
 #' @seealso

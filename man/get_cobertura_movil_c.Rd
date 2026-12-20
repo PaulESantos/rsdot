@@ -56,7 +56,7 @@ en caché: \code{tools::R_user_dir("rsdot", which = "cache")/cobertura_movil/}.
 Los datos están en formato GeoPackage (.gpkg).
 }
 \examples{
-\dontrun{
+\donttest{
 # Ver departamentos disponibles
 get_cobertura_movil()
 
